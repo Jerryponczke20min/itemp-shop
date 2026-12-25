@@ -1,0 +1,11 @@
+name: BosyItemShop
+version: 1.0
+main: pl.bosy.itemshop.BosyItemShop
+api-version: '1.21'
+depend: [BosyBoard]
+commands:
+  itemshop:
+    description: Item Shop za vPLN
+permissions:
+  itemshop.admin:
+    default: op

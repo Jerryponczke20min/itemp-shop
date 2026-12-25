@@ -1,0 +1,5 @@
+# komendy uzywane przez przyciski w edytorze
+komenda-ranga: "rangi ustaw {gracz} {nazwa}"
+komenda-klucz: "create daj {gracz} {nazwa} {ilosc}"
+# komenda po uplywie czasu rangi
+komenda-ranga-koniec: "rangi ustaw {gracz} Gracz"
